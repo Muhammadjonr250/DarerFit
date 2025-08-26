@@ -1,0 +1,19 @@
+.eight1{
+    text-align: center;
+    padding-top: 150px;
+}
+.eight1 h5{
+    color: gray;
+}
+.eight1 h1{
+    font-size: 40px;
+    padding-top: 20px;
+}
+.eight1 p{
+    padding-top: 20px;
+    color: gray;
+    font-size: 13px;
+}
+.eightbtn{
+    margin-top: 50px;
+}

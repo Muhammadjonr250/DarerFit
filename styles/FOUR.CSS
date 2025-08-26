@@ -1,0 +1,125 @@
+
+.four2{
+    text-align: center;
+    padding-top: 150px;
+}
+
+.four2 p{
+    padding-top: 20px;
+    color: gray;
+}
+.four2 h1{
+    font-size: 40px;
+}
+
+.four_child1{
+    width: 300px;
+    height: 400px;
+    background-color: rgba(15, 1, 24, 0.493);
+    margin: 20px;
+    border-radius: 10px;
+ border: 1px solid transparent;
+ text-align: center;
+}
+.four_child1 h2{
+    padding-top: 30px;
+}
+.four_child1 h1{
+    font-size: 50px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.four_child1 p{
+    color: gray;
+    padding-top: 15px;
+    font-size: 12px;
+}
+.four3btn{
+    background-color: transparent;
+    border: 1px solid crimson;
+    color: crimson;
+    margin-top: 80px;
+}
+
+
+.four_child2{
+    width: 300px;
+    height: 400px;
+    background-color: rgba(15, 1, 24, 0.493);
+    margin: 20px;
+    border-radius: 10px;
+ border: 1px solid transparent;
+ text-align: center;
+}
+.four_child2 h2{
+    padding-top: 30px;
+}
+.four_child2 h1{
+    font-size: 50px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.four_child2  p{
+    color: gray;
+    padding-top: 15px;
+    font-size: 12px;
+}
+
+.four3btn1{
+margin-top: 50px;
+}
+
+
+
+
+.four_child3{
+    width: 300px;
+    height: 400px;
+    background-color: rgba(15, 1, 24, 0.493);
+    margin: 20px;
+    border-radius: 10px;
+ border: 1px solid transparent;
+ text-align: center;
+}
+.four_child3 h2{
+    padding-top: 30px;
+}
+.four_child3 h1{
+    font-size: 50px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.four_child3  p{
+    color: gray;
+    padding-top: 15px;
+    font-size: 12px;
+}
+
+.four3{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.four3btn2{
+    margin-top: 20px;
+    background-color: transparent;
+    border: 1px solid crimson;
+    color: crimson;
+}
+
+
+
+
+@media (max-width: 680px) {
+.four3{
+    flex-direction: column;
+}
+
+
+
+}

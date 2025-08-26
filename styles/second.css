@@ -1,0 +1,51 @@
+.second1{
+    display: flex;
+   gap: 300px;
+    align-items: center;
+    padding-top: 400px;
+
+}
+.second2 img{
+    width: 400px;
+    border-radius: 12px
+}
+.second3 h1{
+    font-size: 45px;
+}
+.second3 p{
+    font-size: 20px;
+    padding-top: 20px;
+    line-height: 1;
+}
+.second3 .secondbtn{
+    margin-top: 20px;
+}
+@media (max-width: 1024px) {
+.second1{
+    gap: 150px;
+}
+    .second2 img{
+        width: 100%;
+    }
+    .second3 h1{
+        font-size: 25px;
+    }
+    .second3 p{
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .second1{
+        gap: 20px;
+    }
+        .second2 img{
+            width: 100%;
+        }
+        .second3 h1{
+            font-size: 20px;
+        }
+        .second3 p{
+            font-size: 14px;
+        }
+    }

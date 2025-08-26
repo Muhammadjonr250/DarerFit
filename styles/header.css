@@ -1,0 +1,83 @@
+
+
+.header_content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.logo img {
+  max-width: 45px;
+  transform: rotate(-45deg);
+}
+
+.logo h2 {
+  font-weight: 500;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 35px;
+  color: lightgray;
+}
+.nav-links li {
+  border-bottom: 1px solid transparent;
+}
+.nav-links li:hover {
+  color: white;
+  cursor: pointer;
+  border-bottom: 1px solid crimson;
+}
+
+.header_auth {
+  display: flex;
+  gap: 10px;
+}
+
+.auth_btn.auth_btn.login_btn {
+  background-color: transparent;
+}
+
+.menu_icon {
+  font-size: 45px;
+  cursor: pointer;
+  display: none;
+}
+
+.auth_btn.active {
+  background-color: crimson;
+}
+
+@media (max-width: 992px) {
+  .nav-links {
+    gap: 20px;
+  }
+
+  .auth_btn.signup_btn {
+    display: none;
+  }
+
+  .auth_btn.login_btn {
+    background-color: crimson;
+    padding: 8px 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .header_auth {
+    display: none;
+  }
+  .menu_icon {
+    display: block;
+  }
+}
